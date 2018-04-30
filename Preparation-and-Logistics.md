@@ -1,5 +1,5 @@
 ## Location
-* Open Book - 2nd floor (follow directional signs)
+* [Open Book](http://www.openbookmn.org/) - 1011 Washington Avenue South - 2nd floor (follow directional signs)
 * WIFI SSID: Will be provided in-class  
 * [MAP](https://drive.google.com/open?id=1SxPLmIPVaTEuysy466F59Tuc5XQO2eVw&usp=sharing)
 
