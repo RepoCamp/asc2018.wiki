@@ -1,12 +1,15 @@
 ## Location
-* ROOM: [OHSU Biomedical Information Communication Center (BICC) Library](https://goo.gl/maps/YqqfY64kFjS2) in room 429 (4th floor).   
-* CAMPUS MAP: [basic](https://www.ohsu.edu/xd/about/visiting/upload/HCM_3072719_OHSU_ext_map_BW_8-5x11_2017_.pdf) and [interactive](http://www.ohsu.edu/map/?id=439&mrkIid=32185)  
-* DINING OPTIONS: [Upper Campus](http://www.ohsu.edu/xd/about/services/food-and-nutrition/where-to-eat/upload/wayfinding-22-14-1map-noCatering.pdf)
-* WIFI SSID: Will be provided in-class 
+* Open Book - 2nd floor (follow directional signs)
+* WIFI SSID: Will be provided in-class  
+* [MAP](https://drive.google.com/open?id=1SxPLmIPVaTEuysy466F59Tuc5XQO2eVw&usp=sharing)
+
+## Getting to class
+* From Aloft - class is located across the street and on the next block over - southeast (left) from the main hotel entrance 
+* NOTE: Please leave enough time to grab a coffee, breakfast or snack. Refreshments will not be available during class. Conexion is a great coffee shop and bistro on the main floor of Open Book. 
 
 ## Schedule
-  * Camp will be held 9:00am - 4:30pm Monday through Thursday
-  * Camp facilitators will hold office hours from 8:00am-9:00am Tuesday, Wednesday, and Thursday before class
+  * Camp will be held 9:00am - 4:30pm Monday through Wednesday
+  * Camp facilitators will hold office hours from 8:00am-9:00am (DAYS???)
 
 ## Connect
   * Samvera Slack #repo-camp channel: https://samvera.slack.com/messages/repo-camp
@@ -24,7 +27,13 @@ Please bring the following items with you to the classroom
 * You'll also need a text editor or IDE to edit your rails application.  We like [TextMate](https://macromates.com), [Atom](https://atom.io), [RubyMine](https://www.jetbrains.com/ruby/), but any good text editor you're comfortable with will do.  Syntax highlighting and code completion are nice features to have.  We even have friends who use [Emacs](https://www.gnu.org/software/emacs/) and [vim](https://www.vim.org)!
 * If you have never used Ruby, visit http://tryruby.org for an interactive tutorial.
 
-**NOTE:** We’ll also have plenty of time in class to help get you setup.  If you run into any problems, we’ll be there to help .  
+**NOTE:** We’ll also have plenty of time in class to help get you setup.  If you run into any problems, we’ll be there to help.  
 
 ## Local Info
-*Pending*
+* Transportation options to Aloft or Open Book from MSP airport: 
+  * Cab/Lyft/Uber
+  * Blue Line (light rail) brings you within blocks of the hotel
+* This [Map](https://drive.google.com/open?id=1SxPLmIPVaTEuysy466F59Tuc5XQO2eVw&usp=sharing) shows the venue, hotel, restaurants, and things to do around town
+* Lunch options near class are numerous - See map (directly above) or just head out and see what strikes you. 
+* Dinner options are even more numerous - enjoy what Mpls has to offer! 
+* Check out the [Nice Ride Station Map](https://secure.niceridemn.org/map/) for zipping around on bike from one end of town to the other. 
