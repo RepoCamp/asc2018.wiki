@@ -5,7 +5,7 @@
 
 ## Getting to class
 * From Aloft - class is located across the street and on the next block over - southeast (left) from the main hotel entrance 
-* NOTE: Please leave enough time to grab a coffee, breakfast or snack. Refreshments will not be available during class. Conexion is a great coffee shop and bistro on the main floor of Open Book. 
+* NOTE: Please leave enough time to grab a coffee, breakfast or snack. Refreshments will not be available during class. [Conexion](http://conexionbistro.com/openbook/) is a great coffee shop and bistro on the main floor of Open Book. 
 
 ## Schedule
   * Camp will be held 9:00am - 4:30pm Monday through Wednesday
@@ -30,9 +30,9 @@ Please bring the following items with you to the classroom
 **NOTE:** We’ll also have plenty of time in class to help get you setup.  If you run into any problems, we’ll be there to help.  
 
 ## Local Info
-* Transportation options to Aloft or Open Book from MSP airport: 
+* Transportation options to [Aloft](http://www.starwoodhotels.com/alofthotels/property/overview/index.html?propertyID=3074&SWAQ=958P) or [Open Book](http://www.openbookmn.org/) from MSP airport: 
   * Cab/Lyft/Uber
-  * Blue Line (light rail) brings you within blocks of the hotel
+  * [Blue Line](https://www.metrotransit.org/metro-blue-line) (light rail) brings you within blocks of the hotel
 * This [Map](https://drive.google.com/open?id=1SxPLmIPVaTEuysy466F59Tuc5XQO2eVw&usp=sharing) shows the venue, hotel, restaurants, and things to do around town
 * Lunch options near class are numerous - See map (directly above) or just head out and see what strikes you. 
 * Dinner options are even more numerous - enjoy what Mpls has to offer! 
