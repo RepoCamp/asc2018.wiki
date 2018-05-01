@@ -13,35 +13,4 @@
 * Repeat
 
 ## Team Development Backlog
-  * Change the banner image 
-  * Add my team's logo
-  * Change the application name
-  * Add git-sha footer https://curationexperts.github.io/playbook/every_project/git_sha.html
-  * Configure background jobs using sidekiq
-  * Add another metadata field
-  * Add date slider
-  * Add LDAP authentication (big - follow a recipe)
-  * Add a badge presenter for items deposited in the last 2 hours (i.e. show a badge that says 
-  * Add a controlled vocab for 
-  * Add cloud upload (browse everything)
-  * Set up an Image work type
-    * with pan & zoom viewer
-  * Set up an Audio work type
-  * Set up an ETD work type (see Mahonia, Laevigata, Alexandria models)
-  * Add a simple CSV importer
-  * Enable full text indexing
-  * Add a cinematographer field - http://id.loc.gov/vocabulary/relators/cng.html 
-  * Add a new facet (browse) field
-  * Customize which fields are searched
-  * Customize notification messages
-  * Configure two-step mediated deposit
-  * Configure Hydra Role management to support admins
-  * Use config/role_map.yml to set up an administrator
-  * Add a Blurb Writer field - http://id.loc.gov/vocabulary/relators/blw.html
-  * Set up Travis-CI for your test suite
-  * Add a Travis badge to the readme
-  * Add an additional Resource Type on the deposit form
-  * Require users to provide a `License` when depositing a new item
-  * Add some sample content to the repo (no code required!)
-  * Update the README
-  * Exclude file name matches from search results
+  * TBA
