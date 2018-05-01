@@ -8,7 +8,7 @@
   * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct)
 
 ## Day One Morning - *MONDAY*
-  * Office Hours: 8:15 -- 9:00
+  * Office Hours: 8:15 --- 9:00
 
 
 ## Day One Afternoon
