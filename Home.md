@@ -9,21 +9,26 @@
 
 ## Day One Morning - *MONDAY*
   * Office Hours: 8:15 - 9:00
-  * Setup & Deployment of Hyrax 2.1.0
+  * Setup & Deployment of Hyrax 2.1.x
   * Extending Hyrax
 
-
 ## Day One Afternoon
-  * 
+  * Advanced Testing with RSpec & Capybara
+  * Production Queues with ActiveJob & SideKiq
 
 ## Day Two Morning - *TUESDAY*
-  * 
+  * Collaborative Development Practices
+  * Team Development Sprints
 
 ## Day Two Afternoon
-  * 
+  * Workflow Configuration in Hyrax 2.x
+  * Team Development Sprints
 
 ## Day Three Morning - *WEDNESDAY*
-  * 
+  * Valkyrie
+  * Team Development Sprints
 
 ## Day Three Afternoon
-  * 
+  * Collections in Hyrax 2.1.x
+  * Team Development Sprints
+  * Demos, Discussion & Questions
