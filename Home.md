@@ -36,3 +36,4 @@ The goal of Advanced Samvera Camp is to give experienced developers an opportuni
   * Collections in Hyrax 2.1.x
   * Team Development Sprints
   * Demos, Discussion & Questions
+  * Happy Hour! 🎊
