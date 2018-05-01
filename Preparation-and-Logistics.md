@@ -18,7 +18,6 @@
 ## Supplies
 Please bring the following items with you to the classroom
 * Your own laptop & power pupply
-* Headphones or earbuds 
 * Water bottle or travel mug
 
 ## Pre-Class Homework  
