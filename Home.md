@@ -1,4 +1,5 @@
-
+<img align='right' height='100px' src='http://camp.curationexperts.com/sample-assets/Samvera%20Camp.png' />
+The goal of Advanced Samvera Camp is to give experienced developers an opportunity to learn about and experiment with recent advances in the Samvera stack, especially in Hyrax.  There’s a lot of ground to cover and we can't cover everything in-depth in three days, but we hope to provide exercises, discussion, and demonstration that help accelerate your work when you get back home!
 
 ## ADMINISTRIVIA
   * [Preparation & Logistics](Preparation-and-Logistics)
