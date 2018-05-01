@@ -22,7 +22,7 @@ Please bring the following items with you to the classroom
 
 ## Pre-Class Homework  
 * You'll need a [GitHub](https://github.com) account to complete the collaborative development exercises. Please sign up if you don't already have an account. 
-* Please ensure you have a working Samvera development environment before Monday morning. If you are having trouble getting these tests to pass, be sure come in for Monday office hours. We have that time reserved for getting everyone up-and-running, and are hoping to avoid spending class time on basic setup.
+* Please ensure you have a working Samvera development environment before Monday morning. (INSTRUCTIONS FOR TESTS HERE). If you are having trouble getting these tests to pass, be sure come in for Monday office hours. We have that time reserved for getting everyone up-and-running, and are hoping to avoid spending class time on basic setup.
 * You'll also need a text editor or IDE to edit your rails application.  We like [TextMate](https://macromates.com), [Atom](https://atom.io), [RubyMine](https://www.jetbrains.com/ruby/), but any good text editor you're comfortable with will do.  Syntax highlighting and code completion are nice features to have.  We even have friends who use [Emacs](https://www.gnu.org/software/emacs/) and [vim](https://www.vim.org)!
 
 **NOTE:** We’ll also have plenty of time in class to help get you setup.  If you run into any problems, we’ll be there to help.  
