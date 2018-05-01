@@ -1,33 +1,11 @@
-* Stop the VM if it's running
-    1. Find the terminal window where you started vagrant
-    1. Exit the VM if needed (i.e. if you have a `*vagrant@camper` prompt: `exit`
-    1. Type   
-       `vagrant halt`
-
-* Start the VM if it's not running
-    1. Open a new terminal window on your host system
-    1. Change directory to the directory with `Vagrantfile` in it
-    1. Type   
-       `vagrant up`
-
-* Connect to the VM
-    1. From the directory with `Vagrantfile` in it on your host system, type  
-       `vagrant ssh`
-    1. For the tutorials here, you'll always want to run from the same directory.
-       Change your working directory:   
-       `cd /vagrant/ohsu2018`
 
 * Start Solr, Fedora, and web servers **hydra:server**
-    1. Open a separate terminal and connect to a new ssh session where 
-    you can leave the servers running (see the steps above)
-    1. Type `cd /vagrant/ohsu2018` to change directory to the root of your Rails application
-    1. Type `rails hydra:server` to start Solr, Fedora, and the Web server
+    1. Open a separate terminal where you can leave the servers running
+    1. From the root of your Hyrax project, run `rails hydra:server` to start Solr, Fedora, and the Web server
 
 * Start Solr, Fedora servers for you test environment *hydra:test_server*
-    1. Open a separate terminal and connect to a new ssh session where 
-    you can leave the servers running (see the steps above)
-    1. Type `cd /vagrant/ohsu2018` to change directory to the root of your Rails application
-    1. Type `rails hydra:test_server` to start Solr, Fedora, and the Web server
+    1. Open a separate terminal where you can leave the servers running
+    1. From the root of your Hyrax project, run `rails hydra:test_server` to start Solr, Fedora, and the Web server
        >*ALTERNATE* Instead of leaving your test servers running using the command in 3.
        You can start your servers each time using `rails ci` and Solr and Fedora will start
        before running the tests and then shut down automatically after the test suite has run
