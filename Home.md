@@ -29,7 +29,7 @@
   * Team Development Sprints
 
 ## Day Three Lunch
-  * Parking Lot Brown-bag Session
+  * Brown-bag Session: Parking Lot Items & Questions
 
 ## Day Three Afternoon
   * Collections in Hyrax 2.1.x
