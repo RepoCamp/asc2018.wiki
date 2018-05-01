@@ -28,6 +28,9 @@
   * Valkyrie
   * Team Development Sprints
 
+## Day Three Lunch
+  * Parking Lot Brown-bag Session
+
 ## Day Three Afternoon
   * Collections in Hyrax 2.1.x
   * Team Development Sprints
