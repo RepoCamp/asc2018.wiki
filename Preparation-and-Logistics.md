@@ -25,7 +25,7 @@ Please bring the following items with you to the classroom
 * Please ensure you have a working Samvera development environment before Monday morning. Follow the [Development Setup](https://github.com/RepoCamp/asc2018#development-setup) instructions on this repository and make sure you can run the test suite and deposit an item successfully. 
 * You'll also need a text editor or IDE to edit your rails application.  We like [TextMate](https://macromates.com), [Atom](https://atom.io), [RubyMine](https://www.jetbrains.com/ruby/), but any good text editor you're comfortable with will do.  Syntax highlighting and code completion are nice features to have.  We even have friends who use [Emacs](https://www.gnu.org/software/emacs/) and [vim](https://www.vim.org)!
 
-**NOTE:** If you are having trouble getting these tests to pass, be sure come in for Monday office hours. We have that time reserved for getting everyone up-and-running, and are hoping to avoid spending class time on initial setup. 
+**NOTE:** If you are having trouble getting your development environment working, be sure come in for Monday office hours. We have that time reserved for getting everyone up-and-running, and are hoping to avoid spending class time on initial setup. 
 
 ## Local Info
 * Transportation options to [Aloft](http://www.starwoodhotels.com/alofthotels/property/overview/index.html?propertyID=3074&SWAQ=958P) or [Open Book](http://www.openbookmn.org/) from MSP airport: 
