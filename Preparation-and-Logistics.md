@@ -9,7 +9,7 @@
 
 ## Schedule
   * Camp will be held 9:00am - 4:30pm Monday through Wednesday
-  * Camp facilitators will hold office hours each day of camp from 8:00am-9:00am
+  * Camp facilitators will hold office hours each day of camp from 8:15am-9:00am
 
 ## Connect
   * Samvera Slack #repo-camp channel: https://samvera.slack.com/messages/repo-camp
