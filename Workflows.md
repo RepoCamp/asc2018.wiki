@@ -13,6 +13,8 @@ In your rails console, do the following:
 2.4.2 : > admin_set.permission_template.available_workflows
 2.4.2 : > admin_set.permission_template.active_workflow
 2.4.2 : > osmd = admin_set.permission_template.available_workflows.find_by_name("one_step_mediated_deposit")
+2.4.2 : > Sipity::Workflow.activate!(permission_template: admin_set.permission_template, workflow_id: osmd.id)
+2.4.2 : > admin_set.permission_template.active_workflow
 ```
 **Note**: It isn't obvious in a small system where you only have one copy of each workflow, but each AdminSet has its own copy of each workflow. For example, here are two AdminSets, each using a workflow called `emory_one_step_approval`. Note, however, that each of these AdminSet objects has a *different instance* of `emory_one_step_approval`, one that is specific to that AdminSet's permission template. 
 ```ruby
