@@ -63,7 +63,8 @@ self.terms += [:resource_type, :year]
     * `form.class.model_attributes(ActionController::Parameters.new(year: ['1999']))`
 * Presenters
   * Encapsulate logic for displaying models;
-  * Avoid bloated, multi-responsibility view helpers.
+  * Avoid bloated, multi-responsibility view helpers;
+  * Interact with data cached/indexed in Solr;
   * E.g. A presenter with a custom citation: https://github.com/curationexperts/mahonia/blob/master/app/presenters/hyrax/etd_presenter.rb#L7-L11
 * Indexers
 * Renderers
