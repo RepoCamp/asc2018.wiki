@@ -24,12 +24,13 @@ If you have changes in your current branch -- you can check on this via `git sta
 
   1. Add the field to the feature spec; in `spec/features/create_work_spec.rb`:
 ```ruby
-  click_link("Additional fields")
-  fill_in "Year", with: "2005"
+click_link("Additional fields")
+fill_in "Year", with: "2005"
 ```
   1. Add the field to model's unit tests; in `spec/models/work_spec.rb`:
 ```ruby
-...
+require 'rails_helper'
+
 RSpec.describe Work do
   subject(:work) { described_class.new(year: ['2018']) }
 
