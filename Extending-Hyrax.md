@@ -51,9 +51,16 @@ self.terms += [:resource_type, :year]
 ## Design Patterns in Hyrax (Beyond MVC)
 
 * Form Objects
-  * 
-  * See: [Hydra::Editor](https://github.com/samvera/hydra-editor)
-  * 
+  * Provide a pseudo-model (Delegator) to handle form input;
+  * See: [Hydra::Editor](https://github.com/samvera/hydra-editor);
+  * Extend to:
+    * configure form fields;
+    * transform values
+  * Try:
+    * `form.required_fields`
+    * `form.primary_terms`
+    * `form.secondary_terms`
+    * `form.class.model_attributes(ActionController::Parameters.new(year: ['1999']))`
 * Presenters
   * Encapsulate logic for displaying models;
   * Avoid bloated, multi-responsibility view helpers.
@@ -62,6 +69,7 @@ self.terms += [:resource_type, :year]
 * Renderers
   * Provide formatting for a specific field/data type;
   * See [Hyrax::AttributeRenderer](https://github.com/samvera/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/renderers/hyrax/renderers/attribute_renderer.rb)
+  * 
 
 
 
