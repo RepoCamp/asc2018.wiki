@@ -1,8 +1,3 @@
-## Goals
-
-  * Understand design patterns and safe extension points for Hyrax
-  * Understand the actor stack
-
 ## Setup
 
 ### (OPTIONAL) Save your current changes
@@ -53,8 +48,12 @@ end
 self.terms += [:resource_type, :year] 
 ```
 
-## Design Patterns (Beyond MVC)
+## Design Patterns in Hyrax (Beyond MVC)
 
+
+* Form Objects
+* Presenters
+* 
 
 
 ## Extending the ActorStack
