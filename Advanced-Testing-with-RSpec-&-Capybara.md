@@ -21,4 +21,4 @@ If you have changes in your current branch -- you can check on this via `git sta
 
 ## Deciding what to test (aka making major life decisions)
 
-![Test Pyramid](https://martinfowler.com/bliki/images/testPyramid/test-pyramid.png)
+[![Test Pyramid](https://martinfowler.com/bliki/images/testPyramid/test-pyramid.png)](https://martinfowler.com/bliki/TestPyramid.html)
