@@ -52,6 +52,7 @@ self.terms += [:resource_type, :year]
 
 
 * Form Objects
+  * [Hydra::Editor](https://github.com/samvera/hydra-editor)
 * Presenters
 * 
 
