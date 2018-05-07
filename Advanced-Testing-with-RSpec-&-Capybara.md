@@ -14,7 +14,7 @@ If you have changes in your current branch -- you can check on this via `git sta
 
 ### Check out working branch
 
-`git checkout testing-begin`
+`git checkout lesson_2_start`
 
 > NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
-`git checkout testing-begin`
+`git checkout lesson_2_start`
