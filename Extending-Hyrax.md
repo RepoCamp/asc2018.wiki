@@ -64,12 +64,13 @@ self.terms += [:resource_type, :year]
 * Presenters
   * Encapsulate logic for displaying models;
   * Avoid bloated, multi-responsibility view helpers;
-  * Interact with data cached/indexed in Solr;
+  * Interact with data cached model data;
   * E.g. A presenter with a custom citation: https://github.com/curationexperts/mahonia/blob/master/app/presenters/hyrax/etd_presenter.rb#L7-L11
+  * 
 * Indexers
 * Renderers
   * Provide formatting for a specific field/data type;
-  * See [Hyrax::AttributeRenderer](https://github.com/samvera/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/renderers/hyrax/renderers/attribute_renderer.rb)
+  * See: [Hyrax::AttributeRenderer](https://github.com/samvera/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/renderers/hyrax/renderers/attribute_renderer.rb)
   * 
 
 
