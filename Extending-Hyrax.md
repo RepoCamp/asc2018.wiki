@@ -27,5 +27,7 @@ Recall that Rails uses the MVC (model/view/controller) pattern.
 
 ## Extending the ActorStack
 
+[The old way](https://github.com/samvera/sufia/blob/6.x-stable/sufia-models/app/actors/sufia/generic_file/actor.rb).
+
 ### Exercise: Customizing Actor Behavior
 
