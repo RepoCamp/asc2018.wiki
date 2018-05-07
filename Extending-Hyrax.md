@@ -79,6 +79,8 @@ self.terms += [:resource_type, :year]
      * `Work.indexer.new(work).generate_solr_document`
      * `work.to_solr`
 * Other Key Interfaces:
+  * [Ability](https://github.com/CanCanCommunity/cancancan/wiki/Defining-Abilities)
+    * Hyrax -> Hydra Head -> Blacklight Access Controls -> CanCanCan
   * [SearchBuilders](https://www.rubydoc.info/gems/blacklight/Blacklight/SearchBuilder)
     * [Example exercise](https://samvera.github.io/touring_samvera_index.html#slide-68
 https://samvera.github.io/touring_samvera_index.html#slide-68)
