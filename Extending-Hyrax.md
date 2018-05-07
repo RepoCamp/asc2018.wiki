@@ -55,7 +55,7 @@ self.terms += [:resource_type, :year]
   * See: [Hydra::Editor](https://github.com/samvera/hydra-editor);
   * Extend to:
     * configure form fields;
-    * transform values
+    * transform values.
   * Try:
     * `form.required_fields`
     * `form.primary_terms`
@@ -65,9 +65,14 @@ self.terms += [:resource_type, :year]
   * Encapsulate logic for displaying models;
   * Avoid bloated, multi-responsibility view helpers;
   * Interact with data cached model data;
+  * Extend to
   * E.g. A presenter with a custom citation: https://github.com/curationexperts/mahonia/blob/master/app/presenters/hyrax/etd_presenter.rb#L7-L11
-  * 
+  * Commonly customized: `WorkShowPresenter`.
 * Indexers
+  * See: [ActiveFedora::IndexingService](https://www.rubydoc.info/github/projecthydra/active_fedora/ActiveFedora/IndexingService);
+  * Try:
+     * `Work.indexer.new(work).generate_solr_document`
+     * `work.to_solr`
 * Renderers
   * Provide formatting for a specific field/data type;
   * See: [Hyrax::AttributeRenderer](https://github.com/samvera/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/renderers/hyrax/renderers/attribute_renderer.rb)
