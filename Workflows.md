@@ -27,3 +27,6 @@ irb(main):013:0> geh = AdminSet.where(title: "Global Environmental Health - MPH"
 irb(main):014:0> geh.permission_template.active_workflow
 => #<Sipity::Workflow id: 36, name: "emory_one_step_approval", label: "One-step approval tailored for Emory", description: "A single-step workflow for mediated deposit in whi...", created_at: "2018-03-31 00:05:43", updated_at: "2018-03-31 00:05:48", permission_template_id: 12, active: true, allows_access_grant: false>
 ```
+### 4. Deposit an object into your default admin set
+You should now see that your deposited object doesn't become public right away. Instead, you have a notification that it's awaiting approval. If you log in as an admin, you can also see it awaiting approval in the admin dashboard and you can see a "Review and Approval" panel on the object.
+
