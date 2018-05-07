@@ -91,13 +91,29 @@ The "Actor Stack" is a series of handlers (called "Actors") which manage the cre
 
 ### What does an actor do?
 
+Each actor has a `#next_actor` attribute (passed to the initializer) and must respond to three public methods:
+
   * `#create(env)`
   * `#update(env)`
   * `#destroy(env)`
 
+Each of these may do the following, in any order:
+
+  * perform some work;
+  * mutate the environment (`env`);
+  * call the same method name for the next actor (e.g. `next_actor.create(env)`);
+  * return a boolean (`false` to indicate an errored state).
+
 ### Reasoning about the stack (or what happens when I call into the actor stack?)
 
-The actor stack is defined at:  https://github.com/samvera/hyrax/blob/master/app/services/hyrax/default_middleware_stack.rb
+The default stack is defined at [Hyrax::CurationConcern.actor_factory](https://github.com/samvera/hyrax/blob/master/app/services/hyrax/default_middleware_stack.rb)
+
+  * How can I understand the order of operations and where to insert a new actor?
+  * How are errors handed?
+
+### Customizing the Actors
+
+The actors and their order can be customized by calling `#use`, `#`, or Hyrax::CurationConcern.actor_factory.use Hyrax::Actors::DataciteActor
 
 ### **Exercise**: Customizing Actor Behavior
 
