@@ -32,6 +32,6 @@ Please bring the following items with you to the classroom
   * Cab/Lyft/Uber
   * [Blue Line](https://www.metrotransit.org/metro-blue-line) (light rail) brings you within blocks of the hotel
 * This [Map](https://drive.google.com/open?id=1SxPLmIPVaTEuysy466F59Tuc5XQO2eVw&usp=sharing) shows the venue, hotel, restaurants, and things to do around town
-* Lunch options near class are numerous - See map (directly above) or just head out and see what strikes you. 
+* Lunch options near class are numerous - See map (directly above) or just head out and see what strikes you. Also check out TC Street Food: http://tcstreetfood.com/maps 
 * Dinner options are even more numerous - enjoy what Mpls has to offer! 
 * Check out the [Nice Ride Station Map](https://secure.niceridemn.org/map/) for zipping around on bike from one end of town to the other. 
