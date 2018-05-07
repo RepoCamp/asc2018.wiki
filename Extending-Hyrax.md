@@ -1,6 +1,7 @@
 ## Goals
 
-  * Understand design patterns and safe extension points for Hyrax.
+  * Understand design patterns and safe extension points for Hyrax
+  * Understand the actor stack
 
 ## Setup
 
@@ -22,3 +23,9 @@ If you have changes in your current branch -- you can check on this via `git sta
 ## Design Patterns (Beyond MVC)
 
 Recall that Rails uses the MVC (model/view/controller) pattern.
+
+
+## Extending the ActorStack
+
+### Exercise: Customizing Actor Behavior
+
