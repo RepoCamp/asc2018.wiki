@@ -3,7 +3,6 @@
 LESSONS
 ----
 1. [Extending Hyrax](Extending-Hyrax)
-1. ...
 1. [Collaborative Development](Collaborative-Development)
 1. [Team Development](Team-Development)
 1. [Workflows](Workflows)
