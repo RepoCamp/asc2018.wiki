@@ -86,10 +86,12 @@ self.terms += [:resource_type, :year]
 https://samvera.github.io/touring_samvera_index.html#slide-68)
   * [Renderers](https://github.com/samvera/hyrax/blob/bbefabda2a10795d374a386a9859bf6aad900f40/app/renderers/hyrax/renderers/date_attribute_renderer.rb#L6-L8)
 
+## Extending the Actor Stack
 
-## Extending the ActorStack
+The "Actor Stack" is a . It is an evolution from an [older approach](https://github.com/samvera/sufia/blob/6.x-stable/sufia-models/app/actors/sufia/generic_file/actor.rb) that defined a single "Actor" to for each work type. 
 
-[The old way](https://github.com/samvera/sufia/blob/6.x-stable/sufia-models/app/actors/sufia/generic_file/actor.rb).
+### **Exercise**: Customizing Actor Behavior
 
-### Exercise: Customizing Actor Behavior
-
+  * **Insert Actor behavior to cast all titles to [title case](https://apidock.com/rails/String/titleize) on create/update**.
+    * _hint: try this in `Hyrax::Actors::WorkActor`_
+  * ...
