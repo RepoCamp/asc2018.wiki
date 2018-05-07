@@ -82,8 +82,7 @@ self.terms += [:resource_type, :year]
   * [Ability](https://github.com/CanCanCommunity/cancancan/wiki/Defining-Abilities)
     * Hyrax -> Hydra Head -> Blacklight Access Controls -> CanCanCan
   * [SearchBuilders](https://www.rubydoc.info/gems/blacklight/Blacklight/SearchBuilder)
-    * [Example exercise](https://samvera.github.io/touring_samvera_index.html#slide-68
-https://samvera.github.io/touring_samvera_index.html#slide-68)
+    * [Example exercise](https://samvera.github.io/touring_samvera_index.html#slide-68)
   * [Renderers](https://github.com/samvera/hyrax/blob/bbefabda2a10795d374a386a9859bf6aad900f40/app/renderers/hyrax/renderers/date_attribute_renderer.rb#L6-L8)
 
 ## Extending the Actor Stack
