@@ -50,10 +50,14 @@ self.terms += [:resource_type, :year]
 
 ## Design Patterns in Hyrax (Beyond MVC)
 
-
 * Form Objects
-  * [Hydra::Editor](https://github.com/samvera/hydra-editor)
+  * 
+  * See: [Hydra::Editor](https://github.com/samvera/hydra-editor)
+  * 
 * Presenters
+  * Encapsulate logic for displaying models;
+  * Avoid bloated, multi-responsibility view helpers.
+  * E.g. A presenter with a custom citation: https://github.com/curationexperts/mahonia/blob/master/app/presenters/hyrax/etd_presenter.rb#L7-L11
 * 
 
 
