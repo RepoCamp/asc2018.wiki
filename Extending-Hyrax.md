@@ -96,4 +96,4 @@ The "Actor Stack" is a . It is an evolution from an [older approach](https://git
     * _hint: try this in `Hyrax::Actors::WorkActor`_
   * **Add an Actor that enqueues a job to assign an `#identifier` on create**.
     * Only enqueue the job if the work save succeeds;
-    * You can use `SecureRandom.uuid` to generate the id, but imagine this is an external identifier registry.
+    * You can use `SecureRandom.uuid` to generate the id, but imagine this is an [external identifier registry](https://github.com/curationexperts/mahonia/blob/master/app/jobs/datacite_register_job.rb).
