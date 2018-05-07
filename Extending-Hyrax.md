@@ -10,7 +10,7 @@ If you have changes in your current branch -- you can check on this via `git sta
 
  * `git checkout -b work_in_progress`
  * `git add .`
- * `git commit -m 'checkpoint before beginning first metadata lesson'`
+ * `git commit -m 'checkpoint before beginning extending hyrax lesson'`
 
 ### Check out working branch
 
