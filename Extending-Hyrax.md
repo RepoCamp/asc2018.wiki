@@ -23,19 +23,19 @@ If you have changes in your current branch -- you can check on this via `git sta
 ## Warm Up: Adding a Metadata Field
 
   1. Add the field to the feature spec; in `spec/features/create_work_spec.rb`:
-    ```ruby
-    click_link("Additional fields")
-    fill_in "Year", with: "2005"
-    ```
+```ruby
+  click_link("Additional fields")
+  fill_in "Year", with: "2005"
+```
   1. Add the field to model's unit tests; in `spec/models/work_spec.rb`:
-    ```ruby
-    ...
-    RSpec.describe Work do
-      subject(:work) { described_class.new(year: ['2018']) }
+```ruby
+...
+RSpec.describe Work do
+  subject(:work) { described_class.new(year: ['2018']) }
 
-      it { expect(work).to have_attributes(year: a_collection_containing_exactly('2018')) }
-    end
-  ```
+  it { expect(work).to have_attributes(year: a_collection_containing_exactly('2018')) }
+end
+```
 
 
 ## Design Patterns (Beyond MVC)
