@@ -19,6 +19,6 @@ If you have changes in your current branch -- you can check on this via `git sta
 > NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
 `git checkout lesson_1_start`
 
-##
+## Design Patterns (Beyond MVC)
 
 Recall that Rails uses the MVC (model/view/controller) pattern.
