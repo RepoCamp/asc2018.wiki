@@ -10,7 +10,7 @@ The goal of Advanced Samvera Camp is to give experienced developers an opportuni
 
 ## Day One Morning - *MONDAY*
   * Office Hours: 8:15 - 9:00
-  * Setup & Deployment of Hyrax 2.1.x
+  * Setup & [Deployment](https://docs.google.com/presentation/d/1umxoqmMvQjGlchTpkKvH3meQJ79pyH78XiMPzOrw6gs/edit?usp=sharing) of Hyrax 2.1.x
   * Extending Hyrax
 
 ## Day One Afternoon
