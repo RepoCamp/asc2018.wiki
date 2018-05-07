@@ -69,7 +69,12 @@ self.terms += [:resource_type, :year]
   * E.g. A presenter with a custom citation: https://github.com/curationexperts/mahonia/blob/master/app/presenters/hyrax/etd_presenter.rb#L7-L11
   * Commonly customized: `WorkShowPresenter`.
 * Indexers
+  * Generate JSON for indexing;
+  * Set per-Work type with `Work.indexer`;
   * See: [ActiveFedora::IndexingService](https://www.rubydoc.info/github/projecthydra/active_fedora/ActiveFedora/IndexingService);
+  * Extend to:
+     * add or transform data for Solr indexing (e.g. [IndexesThumbnails](https://github.com/samvera/hyrax/blob/bbec0dbd32af599b4ed80fac23130b3b4cb93433/app/services/hyrax/indexes_thumbnails.rb);
+     * implement complex/nested indexing behavior.
   * Try:
      * `Work.indexer.new(work).generate_solr_document`
      * `work.to_solr`
