@@ -78,11 +78,11 @@ self.terms += [:resource_type, :year]
   * Try:
      * `Work.indexer.new(work).generate_solr_document`
      * `work.to_solr`
-* Renderers
-  * Provide formatting for a specific field/data type;
-  * See: [Hyrax::AttributeRenderer](https://github.com/samvera/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/renderers/hyrax/renderers/attribute_renderer.rb)
-  * 
-
+* Other Key Interfaces:
+  * [SearchBuilders](https://www.rubydoc.info/gems/blacklight/Blacklight/SearchBuilder)
+    * [Example exercise](https://samvera.github.io/touring_samvera_index.html#slide-68
+https://samvera.github.io/touring_samvera_index.html#slide-68)
+  * [Renderers](https://github.com/samvera/hyrax/blob/bbefabda2a10795d374a386a9859bf6aad900f40/app/renderers/hyrax/renderers/date_attribute_renderer.rb#L6-L8)
 
 
 ## Extending the ActorStack
