@@ -1,7 +1,3 @@
-## Goals
-
-  * 
-
 ## Setup
 
 ### (OPTIONAL) Save your current changes
