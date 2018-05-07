@@ -22,7 +22,7 @@ The goal of Advanced Samvera Camp is to give experienced developers an opportuni
   * Team Development Sprints
 
 ## Day Two Afternoon
-  * Workflow Configuration in Hyrax 2.x
+  * [Workflow Configuration in Hyrax 2.x](workflows)
   * Team Development Sprints
 
 ## Day Three Morning - *WEDNESDAY*
