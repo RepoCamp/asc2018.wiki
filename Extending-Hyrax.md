@@ -27,7 +27,7 @@ If you have changes in your current branch -- you can check on this via `git sta
 click_link("Additional fields")
 fill_in "Year", with: "2005"
 ```
-  1. Add the field to model's unit tests; in `spec/models/work_spec.rb`:
+  1. Add `:year` to model's unit tests; in `spec/models/work_spec.rb`:
 ```ruby
 require 'rails_helper'
 
@@ -36,6 +36,17 @@ RSpec.describe Work do
 
   it { expect(work).to have_attributes(year: a_collection_containing_exactly('2018')) }
 end
+```
+  1. Add `#year` to the model; in `app/models/work.rb`:
+```ruby
+  property :year, predicate: "http://www.europeana.eu/schemas/edm/year"
+``` 
+  1. Add `#year` to the form unit tests; in `spec/forms/hyrax/work_form.rb`:
+```ruby
+  it "has the expected terms" do
+    expect(form.terms).to include(:title)
+    expect(form.terms).to include(:year)
+  end
 ```
 
 
