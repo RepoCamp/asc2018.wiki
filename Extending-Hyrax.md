@@ -87,7 +87,17 @@ self.terms += [:resource_type, :year]
 
 ## Extending the Actor Stack
 
-The "Actor Stack" is a . It is an evolution from an [older approach](https://github.com/samvera/sufia/blob/6.x-stable/sufia-models/app/actors/sufia/generic_file/actor.rb) that defined a single "Actor" to for each work type. 
+The "Actor Stack" is a series of handlers (called "Actors") which manage the create/update/destroy processes. The stack provides a home, outside of the controller for these processes. It is an evolution from an [older approach](https://github.com/samvera/sufia/blob/6.x-stable/sufia-models/app/actors/sufia/generic_file/actor.rb) that defined a single "Actor" to for each work type.
+
+### What does an actor do?
+
+  * `#create(env)`
+  * `#update(env)`
+  * `#destroy(env)`
+
+### Reasoning about the stack (or what happens when I call into the actor stack?)
+
+The actor stack is defined at:  https://github.com/samvera/hyrax/blob/master/app/services/hyrax/default_middleware_stack.rb
 
 ### **Exercise**: Customizing Actor Behavior
 
