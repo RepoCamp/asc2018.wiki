@@ -20,9 +20,26 @@ If you have changes in your current branch -- you can check on this via `git sta
 > NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
 `git checkout lesson_1_start`
 
+## Warm Up: Adding a Metadata Field
+
+  1. Add the field to the feature spec; in `spec/features/create_work_spec.rb`:
+  ```ruby
+  click_link("Additional fields")
+  fill_in "Year", with: "2005"
+  ```
+  1. Add the field to model's unit tests; in `spec/models/work_spec.rb`:
+  ```ruby
+  ...
+  RSpec.describe Work do
+    subject(:work) { described_class.new(year: ['2018']) }
+
+    it { expect(work).to have_attributes(year: a_collection_containing_exactly('2018')) }
+  end
+  ```
+
+
 ## Design Patterns (Beyond MVC)
 
-Recall that Rails uses the MVC (model/view/controller) pattern.
 
 
 ## Extending the ActorStack
