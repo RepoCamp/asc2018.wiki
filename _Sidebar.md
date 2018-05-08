@@ -6,6 +6,7 @@ LESSONS
 1. [Collaborative Development](Collaborative-Development)
 1. [Team Development](Team-Development)
 1. [Workflows](Workflows)
+1. [Group Research Spikes](Research-Spike)
 
 REFERENCE
 ----
